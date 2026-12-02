@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guía sencilla sobre el sargazo: qué es, por qué llega, qué riesgos tiene y qué se puede hacer con él.">
+<title>Rumbo al Sargazo · Guía sencilla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="logo" href="#inicio" aria-label="Rumbo al Sargazo, inicio"><span class="mark" aria-hidden="true"></span><span>Rumbo<br>al Sargazo</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu"><span class="sr">Menú</span><i></i></button>
+    <nav id="menu" aria-label="Secciones">
+      <a href="#que-es">Qué es</a>
+      <a href="#llegada">Llegada</a>
+      <a href="#riesgos">Riesgos</a>
+      <a href="#usos">Usos</a>
+      <a href="#acciones">Qué se hace</a>
+      <a href="#glosario">Glosario</a>
+      <a href="#referencias">Fuentes</a>
+      <a class="cta" href="#preguntas">Preguntas</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <svg class="scene" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2A20"/><stop offset=".55" stop-color="#2F7A5E"/><stop offset="1" stop-color="#EFD08C"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F7F62"/><stop offset="1" stop-color="#06201A"/></linearGradient>
+    </defs>
+    <rect width="1440" height="490" fill="url(#sky)"/>
+    <circle cx="1030" cy="470" r="64" fill="#F8DE9F" opacity=".95"/>
+    <path d="M0 490 L0 462 C120 448 210 470 320 458 C430 446 520 470 650 462 C730 456 800 482 880 490Z" fill="#14402F" opacity=".85"/>
+    <rect y="488" width="1440" height="332" fill="url(#sea)"/>
+    <path d="M900 490h260l-30 12h-200z" fill="#F8DE9F" opacity=".35"/>
+    <g fill="none" stroke="#CDEBD6" stroke-opacity=".25" stroke-width="2">
+      <path d="M0 540c120-14 220 14 360 0s240-14 380 0 240 14 380 0 220-12 320 0"/>
+      <path d="M0 600c140 16 240-14 380 0s260 16 400 0 240-14 380 0 200 10 280 0"/>
+      <path d="M0 680c160-18 260 16 420 0s260-18 420 0 220 14 180 0"/>
+    </g>
+    <g id="sargasso" fill="#A9792B"></g>
+  </svg>
+  <div class="shade"></div>
+
+  <div class="hero-in">
+    <h1>Todo sobre el sargazo</h1>
+    <p class="kick">Busca un tema y te llevamos al estudio que habla de eso</p>
+  </div>
+
+  <form class="finder" id="finder" role="search" aria-label="Buscar en los documentos">
+    <label class="grow"><span class="sr">Busca un tema</span><input id="f-q" type="search" placeholder="Busca un tema: biogás, lixiviados, agricultura…"></label>
+    <button type="submit" class="go">Buscar</button>
+  </form>
+  <div class="quick" aria-label="Temas frecuentes">
+    <span>Prueba con:</span>
+    <button type="button" data-q="biogás">Biogás</button>
+    <button type="button" data-q="lixiviados">Lixiviados</button>
+    <button type="button" data-q="agricultura">Agricultura</button>
+    <button type="button" data-q="pretratamiento">Pretratamientos</button>
+    <button type="button" data-q="foro Cancún">Foro de Cancún</button>
+  </div>
+</section>
+
+<section class="strip" aria-label="Cifras clave">
+  <div class="wrap kpis" id="kpis"></div>
+</section>
+
+<main>
+
+<section class="sec" id="que-es">
+  <div class="wrap">
+    <p class="eyebrow">Para empezar</p>
+    <h2>¿Qué es el sargazo?</h2>
+    <p class="lead">Si solo sabes que llega a las playas y huele feo, aquí está lo básico en tres ideas.</p>
+    <div class="cards3 first">
+      <article class="info"><h3>Un alga que flota</h3><p>Es un alga marrón con pequeñas bolitas llenas de aire que la mantienen en la superficie. Flota libre en mar abierto, sin estar pegada al fondo.</p></article>
+      <article class="info"><h3>Viene del Atlántico</h3><p>No crece en las costas mexicanas. Se forma en el Atlántico y las corrientes la empujan hasta el Caribe. Desde 2011 llegan cantidades enormes.</p></article>
+      <article class="info"><h3>Dos especies</h3><p>Las que llegan al Caribe mexicano son <i>Sargassum natans</i> y <i>Sargassum fluitans</i>. Se parecen, pero no acumulan lo mismo: la segunda guarda más arsénico.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="llegada">
+  <div class="wrap">
+    <p class="eyebrow">Llegada</p>
+    <h2>Cada año llega más</h2>
+    <p class="lead">Una tonelada es mil kilos. Cambia la vista y pasa el cursor sobre las barras para ver el dato exacto.</p>
+    <div class="panel-row">
+      <div class="panel">
+        <div class="seg" role="group" aria-label="Vista de la gráfica" id="seg-llegada">
+          <button type="button" data-k="mes" aria-pressed="true">Cuándo (por mes)</button>
+          <button type="button" data-k="mun" aria-pressed="false">Dónde (por municipio)</button>
+        </div>
+        <div id="chart-llegada" class="bars big"></div>
+        <p class="src" id="src-llegada"></p>
+      </div>
+      <div class="panel side">
+        <h3>Toneladas por temporada</h3>
+        <div id="chart-years" class="bars"></div>
+        <p class="src">Secretaría de Marina vía Riviera Maya News, 2025.</p>
+        <hr>
+        <p class="fact"><b>4×</b> lo que ya había llegado a finales de julio de 2026 frente a todo 2025 (SEMARNAT).</p>
+        <p class="fact"><b>35 M t</b> de sargazo flotando en mayo de 2026, el año más fuerte desde que se mide por satélite.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="riesgos">
+  <div class="wrap">
+    <p class="eyebrow">Riesgos</p>
+    <h2>Si se deja pudrir, llega al agua</h2>
+    <p class="lead">El suelo de la Península es piedra caliza con cenotes y grietas. Toca cada paso para ver qué pasa.</p>
+    <div class="panel">
+      <ol class="steps" id="steps"></ol>
+      <div class="step-detail" id="step-detail" aria-live="polite"></div>
+    </div>
+    <div class="cards3" id="risk-cards"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="usos">
+  <div class="wrap">
+    <p class="eyebrow">Usos</p>
+    <h2>¿Se puede aprovechar?</h2>
+    <p class="lead">Sí, y se están probando varias formas. Casi todas son pruebas de laboratorio. Filtra por tema.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por tema"></div>
+    <div class="cards3 first" id="uses"></div>
+    <p class="count" id="uses-count" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sec" id="biogas">
+  <div class="wrap">
+    <p class="eyebrow">Un caso a fondo</p>
+    <h2>Biogás: hay gas, pero poco</h2>
+    <p class="lead">El biogás es la forma más estudiada de aprovechar el sargazo. Esta gráfica compara cuánto metano da cada material: entre más larga la barra, más gas. Las unidades son litros de metano por kilo de materia seca.</p>
+    <div class="panel">
+      <div class="seg" role="group" aria-label="Filtrar comparación" id="seg-biogas">
+        <button type="button" data-k="todo" aria-pressed="true">Todo</button>
+        <button type="button" data-k="comparativa" aria-pressed="false">Comparar con otras algas</button>
+        <button type="button" data-k="pretratamiento" aria-pressed="false">Tratarlo antes</button>
+        <button type="button" data-k="codigestion" aria-pressed="false">Mezclarlo con maíz</button>
+      </div>
+      <div id="chart-biogas" class="bars big"></div>
+      <p class="src">Salgado-Hernández et al. (2023); Villalobos Robles y Kuroda (2023). Los valores con ≈ son cálculos nuestros a partir del porcentaje de mejora que reporta el estudio sobre 177.</p>
+    </div>
+    <div class="cards2">
+      <article class="info"><h3>¿Por qué da poco?</h3><p>Tiene fibras duras de digerir, lignina, polifenoles (sustancias que frenan a los microorganismos) y minerales como sodio, potasio y magnesio.</p></article>
+      <article class="info"><h3>¿Cómo se mejora?</h3><p>Tratarlo antes con calor o ultrasonido, separar la parte líquida de la sólida, o mezclarlo con otros residuos como el maíz.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="acciones">
+  <div class="wrap">
+    <p class="eyebrow">Qué se está haciendo</p>
+    <h2>México y el mundo lo están atendiendo</h2>
+    <p class="lead">Del gobierno a las universidades, el tema ya está en la agenda.</p>
+    <div class="cards2 first" id="acc"></div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas">
+  <div class="wrap">
+    <p class="eyebrow">Preguntas frecuentes</p>
+    <h2>Tus dudas, en palabras sencillas</h2>
+    <label class="bigsearch"><span class="sr">Buscar en preguntas y glosario</span><input id="q2" type="search" placeholder="Busca una palabra…"></label>
+    <p class="count" id="faq-count" aria-live="polite"></p>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="glosario">
+  <div class="wrap">
+    <p class="eyebrow">Glosario</p>
+    <h2>Palabras que verás por ahí</h2>
+    <dl class="gloss" id="gloss"></dl>
+    <p class="count" id="gloss-count" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sec" id="referencias">
+  <div class="wrap">
+    <p class="eyebrow">Fuentes</p>
+    <h2>Para seguir leyendo</h2>
+    <p class="lead">Todo lo de esta página sale de estudios científicos y notas de prensa. Aquí están, para que verifiques los datos o sigas leyendo. Si apenas empiezas, la de «Fácil» es la mejor.</p>
+
+    <div class="results" id="results" hidden aria-live="polite">
+      <div class="rhead"><h3 id="results-title"></h3><button type="button" id="results-clear" class="chip">Borrar búsqueda</button></div>
+      <p class="count" id="results-note"></p>
+      <div class="cards3 first" id="results-list"></div>
+    </div>
+
+    <h3 class="sub">Lecturas recomendadas</h3>
+    <div class="chips" id="ref-chips" role="group" aria-label="Filtrar lecturas"></div>
+    <div class="cards3 first" id="reads"></div>
+    <p class="count" id="reads-count" aria-live="polite"></p>
+
+    <h3 class="sub">¿De dónde sale cada dato?</h3>
+    <div class="origin" id="origin"></div>
+
+    <h3 class="sub">Referencias completas</h3>
+    <ol class="refs" id="refs"></ol>
+    <p class="note2">Los estudios científicos salen de búsquedas propias en OpenAlex (2021–2026). Las cifras de 2026 vienen de notas de prensa y pueden cambiar conforme avance la temporada. Los conteos por país son cálculos nuestros.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Rumbo al Sargazo</b> · Información recopilada de estudios científicos y fuentes oficiales, para que sea más fácil de encontrar.
+    <p class="small"><a href="#referencias">Ver todas las referencias</a></p>
+    <p class="small">Proyecto de la Universidad Politécnica de Yucatán. Esta página es informativa y no sustituye la opinión de especialistas.</p>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
